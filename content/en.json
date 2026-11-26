@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "title": "Drrb Alhimam",
+    "description": "Drrb Alhimam is a licensed non-emergency medical transport company in Riyadh, specialized in transporting the elderly and people with mobility disabilities with equipped vehicles and trained escorts."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About Us",
+    "fleet": "Our Fleet",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Transporting Your Loved Ones with Care",
+    "subtitle": "Drrb Alhimam: Your trusted non-emergency medical transport partner in Riyadh. Serving the elderly and people with mobility disabilities.",
+    "cta": "Book Your Trip Now"
+  },
+  "services": {
+    "title": "Our Specialized Services",
+    "items": [
+      {
+        "name": "Non-Emergency Medical Transport",
+        "description": "Safe and reliable transport service to hospitals and clinics with trained personnel."
+      },
+      {
+        "name": "Dialysis Transport",
+        "description": "Safe and reliable transport service to dialysis appointments with trained drivers and medical staff in specialized equipped vehicles."
+      },
+      {
+        "name": "Physiotherapy Transport",
+        "description": "Specialized and safe transport to physiotherapy and rehabilitation centers with trained personnel."
+      },
+      {
+        "name": "Elderly Care Transport",
+        "description": "Reliable and safe transport service for the elderly with exceptional care.",
+        "features": [
+          "Trained escorts specialized in senior care",
+          "Comfortable vehicles with full amenities",
+          "High safety standards",
+          "24/7 availability for emergencies and bookings",
+          "Qualified doctors and nurses on call",
+          "Medication management and medical monitoring",
+          "Special nutrition services",
+          "Movement assistance and safe transfers",
+          "Emotional support and companionship",
+          "Fast emergency response"
+        ]
+      },
+      {
+        "name": "Airport Transfer Service",
+        "description": "Safe and reliable airport transfer service with trained drivers and professional staff."
+      },
+      {
+        "name": "Event Transfer Service",
+        "description": "Safe and reliable transport service for events and celebrations with trained drivers and professional staff."
+      },
+      {
+        "name": "Transfer & Moving Services",
+        "description": "Reliable and safe transport service for daily commuting and relocation with trained escorts."
+      }
+    ]
+  },
+  "about": {
+    "title": "About Drrb Alhimam",
+    "companyName": "Drrb Alhimam",
+    "operator": "Operated by MTC",
+    "description": "Drrb Alhimam is a licensed non-emergency medical transport company in Riyadh, operated by MTC. We specialize in transporting the elderly and people with mobility disabilities using modern vehicles equipped with wheelchair lifts and medical beds.",
+    "quote": "At Drrb Alhimam, we provide safe and comfortable transport solutions.",
+    "mission": "Your care is our mission.",
+    "features": [
+      "Medically Equipped Vehicles",
+      "Trained Escorts",
+      "Official License from Relevant Authorities"
+    ]
+  },
+  "fleet": {
+    "title": "Our Fleet",
+    "subtitle": "Modern vehicles equipped with the latest medical technology",
+    "vehicles": [
+      {
+        "type": "Van",
+        "description": "Equipped with electronic wheelchair lifts and medical beds"
+      },
+      {
+        "type": "Sedan",
+        "description": "For safe standard transport"
+      },
+      {
+        "type": "SUV",
+        "description": "Four-wheel drive fully equipped vehicle"
+      }
+    ],
+    "features": [
+      "Modern vehicles with latest medical technology",
+      "Wheelchair lift systems",
+      "Movable medical beds",
+      "Climate control systems",
+      "High safety features",
+      "Electronic wheelchair lifts"
+    ]
+  },
+  "app": {
+    "title": "Available On",
+    "description": "Easy and fast booking for medical transport anytime, anywhere"
+  },
+  "contact": {
+    "phone": "+966539799980",
+    "whatsapp": "+966539799980",
+    "email": "info@drrb-alhimam.com",
+    "address": "Riyadh, Saudi Arabia",
+    "hours": "24/7"
+  },
+  "footer": {
+    "tagline": "Your care is our mission.",
+    "description": "Specialists in safe and reliable medical transport",
+    "links": ["Services", "About Us", "Fleet", "Contact Us"],
+    "copyright": "All rights reserved for Drrb Alhimam Company 2024"
+  }
+}
