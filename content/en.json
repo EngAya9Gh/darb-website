@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Drrb Alhimam",
-    "description": "Drrb Alhimam is a licensed non-emergency medical transport company in Riyadh, specialized in transporting the elderly and people with mobility disabilities with equipped vehicles and trained escorts."
+    "description": "Drrb Alhimam is a licensed non-emergency medical transport company, specialized in transporting the elderly and people with mobility disabilities with equipped vehicles and trained escorts."
   },
   "nav": {
     "home": "Home",
@@ -12,7 +12,7 @@
   },
   "hero": {
     "title": "Transporting Your Loved Ones with Care",
-    "subtitle": "Drrb Alhimam: Your trusted non-emergency medical transport partner in Riyadh. Serving the elderly and people with mobility disabilities.",
+    "subtitle": "Drrb Alhimam: Your trusted non-emergency medical transport partner. Serving the elderly and people with mobility disabilities.",
     "cta": "Book Your Trip Now"
   },
   "services": {
@@ -63,8 +63,7 @@
   "about": {
     "title": "About Drrb Alhimam",
     "companyName": "Drrb Alhimam",
-    "operator": "Operated by MTC",
-    "description": "Drrb Alhimam is a licensed non-emergency medical transport company in Riyadh, operated by MTC. We specialize in transporting the elderly and people with mobility disabilities using modern vehicles equipped with wheelchair lifts and medical beds.",
+    "description": "Drrb Alhimam is a licensed non-emergency medical transport company. We specialize in transporting the elderly and people with mobility disabilities using modern vehicles equipped with wheelchair lifts and medical beds.",
     "quote": "At Drrb Alhimam, we provide safe and comfortable transport solutions.",
     "mission": "Your care is our mission.",
     "features": [
@@ -94,7 +93,6 @@
       "Modern vehicles with latest medical technology",
       "Wheelchair lift systems",
       "Movable medical beds",
-      "Climate control systems",
       "High safety features",
       "Electronic wheelchair lifts"
     ]
@@ -107,7 +105,7 @@
     "phone": "+966539799980",
     "whatsapp": "+966539799980",
     "email": "info@drrb-alhimam.com",
-    "address": "Riyadh, Saudi Arabia",
+    "address": "Saudi Arabia",
     "hours": "24/7"
   },
   "footer": {

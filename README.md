@@ -1,8 +1,28 @@
-# Drrb Alhimam website
+# موقع درب الهمم (drrb-alhimam.com)
 
-Static website for drrb-alhimam.com (Arabic at the root, English under `/en/`).
-No build step: the files are served as they are by nginx.
+هذا المستودع فيه **الموقع التعريفي فقط**. لوحة التحكم والتطبيقات في مشروع آخر.
 
-- `page-privacy.html`, `page-terms.html`: privacy policy and terms (also in `en/`).
-- `admin/`: redirects to the admin dashboard.
-- `content/ar.json`, `content/en.json`: page texts.
+## الملفات
+| الملف / المجلد | ماذا فيه |
+|---|---|
+| `index.html` | الصفحة الرئيسية بالعربي |
+| `page-contact.html` · `page-privacy.html` · `page-terms.html` | التواصل · سياسة الخصوصية · الشروط والأحكام (بالعربي) |
+| `en/` | نفس الصفحات بالإنجليزي |
+| `assets/` | الصور والخطوط والتنسيقات والسكربتات. الصور الجديدة توضع في `assets/images/` |
+| `content/` | نصوص الموقع (ar.json · en.json) |
+
+## قواعد مهمة
+1. **لا تغيّروا أسماء الصفحات ولا مكانها.** رابط سياسة الخصوصية والشروط مسجّل في متاجر التطبيقات (App Store و Google Play)، وتغييره يكسر الرابط.
+2. **لا تضيفوا ملفات أو مجلدات بهذه الأسماء في أعلى المستودع:** `admin` · `api` · `build` · `images` · `storage` · `index.php` · `robots.txt` · `favicon.ico`. هذه للوحة التحكم والتطبيقات على نفس الدومين.
+3. **استخدموا روابط نسبية** كما في الملفات الحالية (`assets/...` في الصفحات العربية، و `../assets/...` في `en/`).
+4. أي تعديل على صفحة عربية: عدّلوا نسختها الإنجليزية في `en/` أيضاً إن لزم.
+
+## معاينة التعديلات على جهازكم
+من داخل مجلد المستودع:
+```
+python3 -m http.server 8000
+```
+ثم افتحوا http://localhost:8000
+
+## كيف تصل التعديلات للموقع الحقيقي
+التعديلات هنا **لا تظهر على drrb-alhimam.com تلقائياً**. بعد ما تنتهوا، أبلغوا فريق التطوير: يراجعون التعديلات وينقلونها للموقع.
